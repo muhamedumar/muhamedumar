@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Salom, men Muhammad Umar 👋<br><br>## Nimalar bilan shug'ullanaman<br>- Web sahifalar yasashni o'rganyapman (HTML, CSS, JavaScript)<br>- Python bilan ham tanishganman<br>- Har kuni yangi narsa o'rganib, kichik loyihalar qilaman<br><br>## Texnologiyalar<br>HTML · CSS · JavaScript · Git · GitHub · Python<br><br>## Bog'lanish<br>- LinkedIn: https://www.linkedin.com/in/muhamed-umar<br>- Telegram: @muhammed_umar<br>- Instagram: @_muhamed_umar<br>
+# Salom, men Muhammad Umar 👋<br><br>## Nimalar bilan shug'ullanaman<br>- Web sahifalar yasashni o'rganyapman (HTML, CSS, JavaScript)<br>- Python bilan ham tanishganman<br>- Har kuni yangi narsa o'rganib, kichik loyihalar qilaman<br
 
 
 ## 🌐 Socials:
