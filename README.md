@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Salom, men Muhammad Umar 👋<br><br>## Nimalar bilan shug'ullanaman<br>- Web sahifalar yasashni o'rganyapman (HTML, CSS, JavaScript)<br>- Python bilan ham tanishganman<br>- Har kuni yangi narsa o'rganib, kichik loyihalar qilaman<br
+# Salom, men Muhammad Umar 👋<br>Bog'lanish<br>Telegram: @muhammed_umar
 
 
 ## 🌐 Socials:
