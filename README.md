@@ -1,5 +1,7 @@
 # 💫 About Me:
-# Salom, men Muhammad Umar 👋<br style='font-size:15;'>Bog'lanish<br>Telegram: @muhammed_umar
+# 👋 Hi, I'm Muhammad Umar!
+
+I'm based in Tashkent, Uzbekistan. I'm currently studying Full Stack Development at Najot Ta'lim and pursuing a degree in Accounting at Tashkent State Agrarian University.<br>Bog'lanish<br>Telegram: @muhammed_umar
 
 
 ## 🌐 Socials:
