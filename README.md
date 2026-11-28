@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Salom, men Muhammad Umar 👋<br>Bog'lanish<br>Telegram: @muhammed_umar
+# Salom, men Muhammad Umar 👋<br style='font-size:15;'>Bog'lanish<br>Telegram: @muhammed_umar
 
 
 ## 🌐 Socials:
@@ -15,4 +15,3 @@
 ---
 [![](https://komarev.com/ghpvc/?username=muhamedumar&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
