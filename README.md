@@ -1,7 +1,7 @@
 # 💫 About Me:
 # 👋 Hi, I'm Muhammad Umar!
 
-I'm based in Tashkent, Uzbekistan. I'm currently studying Full Stack Development at Najot Ta'lim and pursuing a degree in Accounting at Tashkent State Agrarian University.<br>Bog'lanish<br>Telegram: @muhammed_umar
+I'm based in Tashkent, Uzbekistan. I'm currently studying Full Stack Development at Najot Ta'lim and pursuing a degree in Accounting at Tashkent State Agrarian University.<br>Connect with Me<br>Telegram: @muhammed_umar<br>phone: +998771571112
 
 
 ## 🌐 Socials:
